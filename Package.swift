@@ -6,15 +6,15 @@ import PackageDescription
 let version = "9.3.0"
 
 enum Checksums {
-    static let iDenfyInternalLoggerChecksum = "5ec1fa7ea0d5e264b2d49997adc3c8c258fddb68d8a1f4007dcd4b77492081c7"
-    static let FaceTecSDKChecksum = "2b193493014c21ce2eda4d8818c8f80522baa031e3f76b9a6b366095e18c4fe4"
-    static let iDenfyLivenessChecksum = "3538e178f986341dc3d0864608ab6b6f2c3cb35a2f78e2636db63a2cc4a64cdf"
-    static let idenfyviewsChecksum = "cd1b8d3d2aba8fc3780fed0e2e246f7a31796e1f631b92d8f5bc7c8dcdd57ef2"
-    static let iDenfySDKChecksum = "313814f3582ae6d46d9020c0ecb3b23c08bb68b85efcc865d731f12724b66b3b"
-    static let idenfycoreChecksum = "83bdf1791e5ad8ba9266212617ea85b5b6bf65af006a531649c745ec6054a90f"
-    static let idenfyNFCReadingChecksum = "9fe5a748d61c0eaf589788918bf47fa359baa4ce3fedaa640dccb905ece17612"
-    static let openSSLChecksum = "a33fa7f682df6550c52347472df169c86bd81f6afa8f7d69ab07bb908adf1039"
-    static let iDenfyBlurGlareDetectionChecksum = "91d2931306c154e4bbc5def7608eab5ae753495a5f5137404182707d850ca1e8"
+    static let iDenfyInternalLoggerChecksum = "6658fcbd824f596b0e0ea8518b06b817d57fa6e4db71aa23109f37ac29dec5a5"
+    static let FaceTecSDKChecksum = "ff8c7f0bc503d190a9b33f5cc4da868ec07544f5dc0fdc892cdaaa8eeace40f8"
+    static let iDenfyLivenessChecksum = "8f2eecf645f74fee70aa40668ce2d713f8afd5837785e1b5020d8544a58650f4"
+    static let idenfyviewsChecksum = "5eed6f4eb15ede96b712553d8ca746ff7d001535a90a143b28954b413e45f406"
+    static let iDenfySDKChecksum = "e5e52783ecaa171c8b76fbd7b328af345f38d659fc0925c356eac679304229ed"
+    static let idenfycoreChecksum = "1578e051851f18663078cc8ebe49427d5e706e4d88eb64d6ec9000e8a2b58139"
+    static let idenfyNFCReadingChecksum = "de27f6566d73a59b212e99809d9c73fda6c611026c60804329fc8bc04fc7142c"
+    static let openSSLChecksum = "053994d3b5cb06347ab74337f36b507d7ac400d7ca82ec5a9c24b037f19ef81c"
+    static let iDenfyBlurGlareDetectionChecksum = "e049597cc5bbfdbe474f911162abde0fb37c885c32359566dcd76adf3a570377"
 }
 
 let package = Package(
